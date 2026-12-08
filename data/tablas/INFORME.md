@@ -19,3 +19,10 @@
 - al día (16 de 45 días)
 ### normativa_precios: SIN CAMBIOS — revisar
 - al día (16 de 180 días)
+
+## 2026-12-08
+
+### comisiones: SIN CAMBIOS — revisar
+- Error: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. Or for the "Authorization" header to be explicitly omitted
+### normativa_precios: SIN CAMBIOS — revisar
+- al día (23 de 180 días)
